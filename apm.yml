@@ -1,0 +1,6 @@
+name:  contact-tap
+version: 1.0.0
+targets: [claude, copilot]
+dependencies:
+  apm:
+    - atiliaa2343/ai-engineering-framework#v0.1.0

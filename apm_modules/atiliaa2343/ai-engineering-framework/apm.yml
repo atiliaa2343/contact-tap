@@ -1,0 +1,7 @@
+name: ai-engineering-framework
+version: 0.1.0
+description: Personal reusable library of agents, instructions, prompts, and templates for spec-driven development across projects.
+license: MIT
+targets: [claude, copilot]
+type: hybrid
+includes: auto
